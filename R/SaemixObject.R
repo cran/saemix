@@ -1,6 +1,9 @@
 
 #' @include aaa_generics.R
-NULL
+#' @include SaemixData.R
+#' @include SaemixModel.R
+#' @include SaemixRes.R
+#' NULL
 
 ####################################################################################
 ####		Defining class containing data, model and options		####
